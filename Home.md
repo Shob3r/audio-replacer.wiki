@@ -4,7 +4,7 @@ Audio Replacer is an application designed for voice recording based on a set of 
 
 This wiki has been created for version 3.1.2, and will be updated for future versions when necessary
 
-## Quick Naigation:
+## Quick Naigation
 - [Source Code](https://github.com/lemons-studios/audio-replacer)
 - [Latest Release](https://github.com/lemons-studios/audio-replacer/releases/latest)
 - WIP, Wiki in progress
