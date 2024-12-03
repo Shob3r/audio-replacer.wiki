@@ -7,4 +7,4 @@ This wiki has been created for version 3.1.2, and will be updated for future ver
 ## Quick Naigation
 - [Source Code](https://github.com/lemons-studios/audio-replacer)
 - [Latest Release](https://github.com/lemons-studios/audio-replacer/releases/latest)
-- WIP, Wiki in progress
+- [Get Started](https://github.com/lemons-studios/audio-replacer/wiki/Get-Started)
