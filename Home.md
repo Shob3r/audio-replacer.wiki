@@ -8,3 +8,4 @@ This wiki has been created for version 3.1.2, and will be updated for future ver
 - [Source Code](https://github.com/lemons-studios/audio-replacer)
 - [Latest Release](https://github.com/lemons-studios/audio-replacer/releases/latest)
 - [Get Started](https://github.com/lemons-studios/audio-replacer/wiki/Get-Started)
+- [Custom Data](https://github.com/lemons-studios/audio-replacer/wiki/Custom-Data)
