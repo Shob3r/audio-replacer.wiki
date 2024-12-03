@@ -10,7 +10,9 @@ The custom data are stored in two separate files, both using the JSON (JavaScrip
 ## Importing Custom Data
 If you are using this with multiple people, you may want to have the exact same pitch/effect data. You may import any JSON file you have downloaded by clicking on the import button in the custom data editor tab:
 
-## How to edit these files
+![image](https://github.com/user-attachments/assets/49e835f3-948c-46a6-accb-8b0e65935c5a)
+
+## How to edit the custom data files
 You can modify these files using the following methods:
 
 1. Open the file manually through file explorer in a text editor of your choice (if you are doing this, I would recommend [Visual Studio Code](https://code.visualstudio.com). I would only recommend this option if you already know what you are doing with json)
