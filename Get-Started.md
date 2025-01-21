@@ -5,7 +5,7 @@ Installing Audio Replacer for the first time is very straightforward. This page 
 To Install Audio Replacer, you must have the following:
 - An x64 CPU. If you don't know what that means & your computer isn't 20-25 years old, you meet this requirement
 - Windows 10 Version 22H2 (Latest version as of writing) or any version of Windows 11
-- ~600mb of storage on your computer (If installing recommended dependencies)
+- ~1.5Gb of storage on your computer (If installing recommended dependencies). Yes I'm aware that's a lot. I'm trying my best to reduce it to something reasonable
 
 ## Install
 To install Audio Replacer, Simply navigate to the [releases page](https://github.com/lemons-studios/audio-replacer/releases/latest) and download the installer executable. It's as easy as that! Make sure to follow through with the setup
