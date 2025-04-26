@@ -5,49 +5,42 @@ Audio Replacer has a built-in feature that allows you to add in pitch modificati
 >Please ensure that your custom data files have valid syntax. not doing so will likely lead to the program crashing when trying to use said custom data. Do not submit an issue if the custom data doesn't work unless you are certain the custom data files should work.
 
 ## General Information
-The custom data are stored in two separate files, both using the JSON (JavaScript Object Notation) format. These files are stored in "[User Home Path]/audio-replacer/config/".
+The pitch filters and audio filters are stored in separate files located in %appdata%\audio-replacer\config (PitchData.json and EffectsData.json) and use the JSON (if you couldn't tell from the file name extension). This guide will attempt to get you used to basic JSON syntax, but it probably won't do the greatest job. I'd suggest doing some further research for this if the instructions are unclear
+
+The audio filters use audio filter lists from FFMpeg. If you don't know anything about FFMpeg and how to write commands for it, I'd (again) suggest doing a bit of research and consulting the [list of filters](https://ffmpeg.org/ffmpeg-filters.html)
 
 ## Importing Custom Data
-If you are using this with multiple people, you may want to have the exact same pitch/effect data. You may import any JSON file you have downloaded by clicking on the import button in the custom data editor tab:
+If you already have a list of pitch and effects filters (maybe someone else made them for you or you are continuing work on another computer), you can import custom data from the data editor page or when you are going through first time setup of the app:
 
-![image](https://github.com/user-attachments/assets/49e835f3-948c-46a6-accb-8b0e65935c5a)
+**Import From Data Editor:**
 
-## How to edit the custom data files
-You can modify these files using the following methods:
+![image](https://github.com/user-attachments/assets/54a26e94-d579-498c-9740-0ee25bd9e296)
 
-1. Open the file manually through file explorer in a text editor of your choice (if you are doing this, I would recommend [Visual Studio Code](https://code.visualstudio.com). I would only recommend this option if you already know what you are doing with json)
-2. Open the file in a text editor of your choice through the app settings (same recommendation as above)
-3. Open the file through the Pitch Editor tab on the application (recommended for people who don't really understand JSON. This method is the simplest out of all of them however). You can switch which file you are editing through the dropdown located on the top right corner of the application
+**Import From Setup:**
 
-However you opened them, you should now have either the pitch or effects data open on your screen. This guide will be using the **Pitch Data** as general examples, except where otherwise specified
+![image](https://github.com/user-attachments/assets/39ab8ea8-9338-400c-824a-e8ed485126c4)
 
-### Syntax
-The data files (by default) have two square brackets. You will want to insert new data in the form of additional square brackets inside of them, like such:
+## How to add custom data profiles
+First, add another set of square brackets (the "[" and "]" keys) and hit enter:
 
-![image](https://github.com/user-attachments/assets/3c5b8c92-9db7-46b0-bb27-f5d611f97754)
+![image](https://github.com/user-attachments/assets/49ee18ed-4a55-4bdb-883b-c40c891e1780)
 
-inside of the new segment of the file you have created, you may add your data to the file.
+Inside of these new square brackets, add a value or filter list inside of some double quotation marks (This example uses the pitch data file, but the process is the same for audio effect filters, just with the filter list instead of a number value). Add a comma after the closing quotation mark:
 
-first, add in a value. if you are editing the Pitch Data file, this should be a multiplicative value based on how much higher or lower you want the output voice to be:
+![image](https://github.com/user-attachments/assets/a9fe87b8-f51f-4a89-beb7-cbe173fd6dca)
 
-![image](https://github.com/user-attachments/assets/d222fe2b-709a-464b-a0f5-c267c5a8e9cd)
+Next, create a new line and add in a name for this new pitch/effect profile. I'll use "Example":
 
-You also want to surround the value with double quotation marks.
-You may also have noticied the comma in the file. The comma tells whatever is reading the file that there is more to the segment/file than just that. the last parts of a segment or file should not have commas.
+![image](https://github.com/user-attachments/assets/86d2c3f8-2543-4c7a-ad9d-b24eaac707bd)
 
-Next, add a "Name". This will be whatever is displayed on the dropdown menu when you select the data you have created:
+Finally, if you are going to add another pitch/effect profile, add a comma after the closing square bracket that holds the profile you created and repeat the first two steps. DO NOT add a comma after your last pitch profile, as it will cause the app to crash due to improper JSON syntax:
 
-![image](https://github.com/user-attachments/assets/fe839625-c375-43f5-b38b-71593167cce5)
+![image](https://github.com/user-attachments/assets/ad41cc82-3b79-41cc-aaad-24e517ccfb08)
 
-As mentioned above, do not insert a comma in the "Name" parameter
+That's it! after you're done, make sure to hit the save button (This will cause an app restart):
 
-That's it! you're done!! Make sure to save the file before trying it out
-If you want to create another item on the custom data you are editing, just add a comma to the end of the square braces you made and repeat all the steps above:
+![image](https://github.com/user-attachments/assets/3fe9ab2c-d0f5-4d78-9ebd-16c4568fdb8b)
 
-![image](https://github.com/user-attachments/assets/f873ae5f-35d8-47df-b1d1-409f9cebc886)
 
-## Custom Effects Information
-For custom audio effects, you will want to know how to use [FFMpeg](https://ffmpeg.org) before creating any data for it. You may follow the steps above, except replacing the value for a FFMpeg audio filter parameter list:
 
-![image](https://github.com/user-attachments/assets/40c52893-c6d3-4d00-9ba6-ed03f43e65f6)
 
