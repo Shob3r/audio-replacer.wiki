@@ -1,37 +1,28 @@
-You may notice that when using the downloaded speech-to-text model, the time it takes for it to process any file can take anywhere upwards of 10+ seconds. This guide aims to show steps on how to fix that by allowing the application to process this on the GPU.
+Audio Replacer contains an optional function to transcribe the voice contents of an audio file to text, which is extremely helpful for files longer than a few seconds. However, out of the box, it's extremely slow. You will need to install either Vulkan or the CUDA runtime to increase transcription speed
 
-## Benefits of processing on the GPU
-GPUs (Graphics cards) have been specifically designed to perform multiple actions at the same time, rather than the CPU, which can only do one action on a given processor at any time. While GPUs were specifically created for game rendering, this an extremely useful property that can be used when using AI models
+## Option 1: Vulkan
+Everyone can download and install Vulkan for improved transcription time. I have seen transcriptions go from 15-20 seconds for a 5s long file to around 5-8. Not the greatest, but it does the job
 
-## Option 1: Nvidia CUDA (Best Speed Improvements)
-If you have an Nvidia GPU from the last 14 years, You should use this. In my testing, transcription speeds for a 5 second long file went from 8-10 seconds to fractions of a second
-### Requirements  
-- An NVIDIA Gpu from [this list](https://developer.nvidia.com/cuda-gpus#collapse4) (Basically any Nvidia GPU that is or is newer than the 400 series)
-- 3gb of storage
+Download and install the latest Vulkan runtime [here](https://vulkan.lunarg.com/sdk/home#windows) (You will want to download the "Runtime installer". avoid installing the SDK as that's only meant for software developers using Vulkan)
 
-### Download CUDA
-You can download the latest version of CUDA [here](https://developer.nvidia.com/cuda-downloads?target_os=Windows&target_arch=x86_64). I would suggest downloading the network installer rather than the local installer
+To install, simply click the "I agree" button. Everything else will be handled from there by the installer
+![image](https://github.com/user-attachments/assets/c130d63b-b3eb-46cf-9f95-f5ad100b1954)
 
-![image](https://github.com/user-attachments/assets/791bceac-fb5e-4e3a-b406-adda2649f46a)
 
-### Install CUDA
-When in the setup, accept the license and then select "Custom (Advanced)" for installation options. Clicking "Express" would overwrite your (likely newer) GPU drivers with an older version.
+## Option 2: CUDA
+This is the fastest option available, but it is only available for those that are using an NVIDIA GPU and for those willing to use up a few extra gigabytes of storage on their computer. Transcription times range in the fractions of a second.
 
-![image](https://github.com/user-attachments/assets/324a89c2-7868-4ed3-8bd4-6e887fa63b10)
+Download the network installer [here](https://developer.nvidia.com/cuda-downloads?target_os=Windows&target_arch=x86_64&target_version=11&target_type=exe_network)
 
-Under "Custom installation options", disable everything except for CUDA
+When installing CUDA, select the custom installation option
 
-![image](https://github.com/user-attachments/assets/d316462d-394c-4b0e-99f6-eb156de90698)
+![image](https://github.com/user-attachments/assets/7dd3539f-9f6f-4d4a-b75c-12dff6a1d362)
 
-You can now proceed with setup as usual. Downloading all data will take a while depending on internet speed, so just sit back and relax
+Uncheck everything except for the cuda runtime (Including the ones that got cut off in the screenshot, the CUDA installer window can't be resized)
 
-## Option 2: Vulkan (Some Speed Improvements)
-The option anyone without an Nvidia GPU should use. In my testing, It took about 5 seconds to process a 5 second long audio file
-### Requirements
-- A dedicated graphics card/built-in CPU graphics that support Vulkan (Most devices released after 2017 support Vulkan). You can check if your graphics device is supported by checking [this list](https://vulkan.gpuinfo.org/)
-- Latest graphics drivers from your GPU manufacturer (Latest drivers are likely already installed from Windows Update)
-- ~50mb of storage space
+![image](https://github.com/user-attachments/assets/e65049dc-4afd-4810-8a93-b1601f13175c)
 
-### Download and install Vulkan
-You can download the Vulkan runtime [here](https://sdk.lunarg.com/sdk/download/1.4.304.0/windows/VulkanRT-1.4.304.0-Installer.exe). Once installed, Audio replacer should automatically be using Vulkan when transcribing files. Installing the runtime doesn't need instructions from me; you only have to click a few buttons on the setup!
 
+
+## Extra Tip: Restart your PC
+Transcription speed changes may not take effect until you restart your computer after installing either Vulkan or CUDA. Shouldn't take long for a reboot!!
