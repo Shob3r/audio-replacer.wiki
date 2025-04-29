@@ -1,13 +1,16 @@
-## Migrating from 3.x to 4.x
-Just run this command in a command prompt or PowerShell window:
-```batch
-move %USERPROFILE%\audio-replacer %AppData%\audio-replacer
-```
+## If you are updating from a version below 4.0:
+Extra application data has moved from ``%UserProfile%\audio-replacer`` to ``%AppData%\audio-replacer``. As of audio replacer 4.3.2, this process is done automatically
 
-## Migrating from 4.x <= 4.2 to 4.x >= 4.3
-After updating, go to settings and click the "repair dependencies" button. This will download a new, smaller version of FFMpeg. 
+## If you are updating from a version below 4.2:
+Gyan.dev FFMpeg full build has been replaced with the essentials build. To get this new version, go to the app settings and click on the "repair dependencies" option. No action is required if you are updating to 4.3.2 or above
 
-If you also installed the Whisper speech-to-text data, run this command in a command prompt or PowerShell window and click on the "download speech transcription data" after restarting audio replacer:
-```batch
-del %APPDATA%\audio-replacer\bin\whisper.bin
-```
+## If you are updating from a version below 4.3:
+Whisper.Net model has been replaced with a model that reduces its size by 100Mb. You will have to manually delete the old model and re-download in the settings page. The model is located at ``%AppData%\audio-replacer\bin\whisper.bin``
+
+## If you are updating from a version below 4.3.1:
+Gyan.Dev FFMpeg has been replaced with an even smaller version version of FFMpeg that I created. Manual re-download is required, like in 4.2.0. No action is required if you are updating to 4.3.2 or above
+
+## If you are updating from a version below 4.3.2
+FFMpeg has been removed from extra application data and is now bundled with the app on install. Furthermore, I have reduced executable size even more since 4.3.1. This process is done automatically and the old executable will be deleted on update.
+
+Because of the removal of FFMpeg, the Whisper.Net binary will be moved to the root of the extra application data folder (rather than being located in the bin/ subdirectory) and the bin/ subdirectory will be deleted
