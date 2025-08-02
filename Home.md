@@ -1,11 +1,14 @@
-# Welcome to the Audio Replacer Wiki!
+<h1 align="center">Welcome to the Audio Replacer Wiki!</h1> 
 
-Audio Replacer is an application designed for voice recording based on a set of input files. It was initially created for the purpose of a Persona 4 Golden total re-dub, as there weren't any application that did something like this. This wiki has been created to explain how to use the application.
+**Audio Replacer** is a cross-platform (Windows + Linux) application that aims to streamline dubbing over video game voice-overs (or any other set of audio files).
 
-This wiki has been revised for version 4.3.2, and future revisions will come out as necessary
+See the [README](https://github.com/lemons-studios/audio-replacer/README.md) for more information
+This wiki has been revised for Audio Replacer 5.0, but parts are still in the last version (v4.3.2). They will be updated as I have time for them
 
 ## Quick Navigation
-- [Source Code](https://github.com/lemons-studios/audio-replacer)
-- [Latest Release](https://github.com/lemons-studios/audio-replacer/releases/latest)
 - [Get Started](https://github.com/lemons-studios/audio-replacer/wiki/Get-Started)
 - [Custom Data](https://github.com/lemons-studios/audio-replacer/wiki/Custom-Data)
+
+## Other Links
+- [Source Code](https://github.com/lemons-studios/audio-replacer)
+- [Download Latest](https://github.com/lemons-studios/audio-replacer/releases/latest)
