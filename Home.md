@@ -8,6 +8,7 @@ This wiki has been revised for Audio Replacer 5.0, but parts are still in the la
 ## Quick Navigation
 - [Get Started](https://github.com/lemons-studios/audio-replacer/wiki/Get-Started)
 - [Custom Data](https://github.com/lemons-studios/audio-replacer/wiki/Custom-Data)
+- [Record Page Hotkeys](https://github.com/lemons-studios/audio-replacer/wiki/Record-Page-Hotkeys)
 
 ## Other Links
 - [Source Code](https://github.com/lemons-studios/audio-replacer)
