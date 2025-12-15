@@ -5,23 +5,16 @@ Download the installer from the [Releases]() page. Updates will be installed aut
 Depending on your Linux distribution, you have a variety of ways of installing the app. Listed below are all official supported methods of installing the app through a package manager.
 
 Updates will be detected, but won't install automatically. You will have to use your package manager to update the app to the latest version
-(TODO: Finish this page once I create these packages)
-### 🕊️ Snap
-
-### 📦 Flatpak
-
-### 💻 Arch Linux (AUR)
-
-### 💿 AppImage
-Update detection is supported, but as AppImage files do not have some package manager system, you will have to manually update each new release from the releases page
 
 ### 🍥 Debian-based distributions (.deb installer)
+Download from the releases page and run the installer. It's that easy
 
 
 ## Migration v4.3.2 and below (Only applies to Windows users):
-If you have custom pitch/effect data files you'd wish to transfer, you may import them in audio replacer 5.0 without issue:
-1. Navigate to the settings page
-2. Select "Import pitch/effect data file"
-3. Navigate to the location of your data file(s). In Audio Replacer 4.3.2 and below, they are stored at ``%appdata%\audio-replacer\config\``
+If you have installed CUDA or Vulkan to improve text transcription time, you may safely remove them from your computer as the feature for using them has not been included in 5.0 due to the fact that text transcription speeds are fast enough by default
 
-If you have installed CUDA or Vulkan to improve text transcription times, you can safely remove them due to 5.0 using cpu-based text transcription and due to Audio Replacer 5.0 being a lot faster in terms of text transcription times
+All pitch and effect JSON files cannot be transferred to version 5.0 and above, due to how each version handle the feature very differently. I'd suggest re-creating the contents of those files from scratch with the new GUI-based Effect Editor
+
+Settings cannot be imported from older versions of Audio Replacer due to the same reason mentioned above
+
+
